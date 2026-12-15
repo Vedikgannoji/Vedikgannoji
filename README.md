@@ -28,9 +28,9 @@ exploring machine learning, data science, and building AI-powered applications t
 Reinforcement learning framework where autonomous vehicles negotiate traffic<br>
 cooperatively through V2V communication, reducing congestion and improving traffic flow.
 
-**[API Performance AutoTuner](https://github.com/Vedikgannoji/API-Performance-Auto-Tuner.git)** &nbsp;·&nbsp; <samp>node.js, express</samp><br>
-Self-monitoring backend system that tracks API performance, detects bottlenecks,<br>
-and applies intelligent optimizations to improve response times automatically.
+**[Tuneio](https://github.com/Vedikgannoji/tuneio)** &nbsp;·&nbsp; <samp>Python, FastAPI, SQLite</samp><br>
+A terminal-first HTTP proxy that tracks per-endpoint latency and errors, flags performance bottlenecks,<br>
+and automatically tunes caching for approved routes. Install with `pip install tuneio`.
 
 **[RoastMyStartup](https://github.com/Vedikgannoji/RoastMyStartup-main.git)** &nbsp;·&nbsp; <samp>react, ai</samp><br>
 AI-powered startup validation platform that delivers brutally honest feedback,<br>
